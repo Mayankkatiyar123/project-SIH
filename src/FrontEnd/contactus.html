@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contactus.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>contact form</title>
+</head>
+<body>
+    
+
+<div class="main">
+
+ <form onsubmit="sendEmail(); reset(); return false;">
+    <div class="row">
+  <div class="input-group">
+<input type="text"  id="name" required>
+<label for="name"><i class="bi bi-person-fill"></i> Your Name</label>
+</div>
+<div class="input-group">
+    <input type="text"  id="number" required>
+    <label for="number"><i class="bi bi-telephone-fill"></i> Phone No.</label>
+</div>
+</div>
+<div class="input-group">
+    <input type="email"  id="email" required>
+    <label for="email"><i class="bi bi-envelope-fill"></i> Email Id</label>
+</div>
+<div class="input-group">
+     <textarea id="message" rows="8" required></textarea>
+     <label for="message"><i class="bi bi-chat-fill"></i> Your Mesaage</label>
+</div>
+
+<button type="submit"><i class="bi bi-send-fill"></i> Submit</button>
+</form>
+
+</div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="info.css">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBcHc1CcQUYT7NJOdRqDbudI7tefIN13fk&libraries=places&callback=initAutocomplete" async defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <img src="assets/logo3.png" alt="" class="logo">
+            <nav>
+        <ul>
+            <li>
+                <a href="after_login.html" class="hover-line">Home</a>
+            </li>
+            <li><a href="about_us.html" class="hover-line">About us</a></li>
+            <li><a href="login.html" class="hover-line">Provide info</a></li>
+            <li><a href="contactus.html" class="hover-line">Contact us</a></li>
+            <li><a href="login.html" class="hover-line">Logout</a></li>
+        </ul>
+        </nav>
+         </div>
+    </div>
+
+    <div class="container1">
+        <div class="school">
+         <h2>School information</h2>
+        </div>
+        <div class="type">
+            <input type="text" placeholder="Enter you school name...." style="width: 89%; height: 35px;">
+        </div>
+        <div class="type">
+            <input type="text" placeholder="Enter you Identification number...." style="width: 89%; height: 35px;">
+        </div>
+       
+        <div class="type">
+            <input type="text" id="autocomplete" placeholder="Loation...(will be added as GPS enabled and can also edit manually)" style="width: 89%; height: 35px;">
+        </div>
+        <div class="type">
+            <input type="text" placeholder="School Type (Private, Public, Government aided)..." style="width: 89%; height: 35px;">
+        </div>
+
+        <div class="drop">
+            <select name="locale" id="locale">
+                <option value="locale">locale</option>
+                <option value="urban">Urban</option>
+                <option value="rural">Rural</option>
+            </select>
+        </div>
+        <div class="type">
+            <input type="text" placeholder="No. of students enrolled" style="width: 30%; height: 35px;">
+        </div>
+        <div class="dropoutr">
+            <h2>Dropout Ratio:</h2>
+        </div>
+        <div class="type">
+            <input type="text" placeholder="Total no. of students who dropped out" style="width: 30%; height: 35px;">
+        </div>
+        <div class="r1">
+        <p>Reasons for drop out :</p>
+        </div>
+        <div class="reasons">
+            <select name="Select from Here " id="Select from Here ">
+                <option value="Select from Here ">Select from Here </option>
+                <option value="urban">Urban</option>
+                <option value="rural">Rural</option>
+            </select>
+        </div>
+        <div class="others">
+            <textarea placeholder="Type here for others...." id="other" cols="100" rows="10"></textarea>
+        </div>
+        <div class="no">
+            <p>Number of students dropped out :</p>
+        </div>
+        <div class="inone">
+        <div class="type2">
+            <input type="text" id="text1" placeholder="Number of male students dropped out" style="width: 30%; height: 35px;">
+        </div>
+        <div class="type2">
+            <input type="text" id="text1" placeholder="Number of male students dropped out" style="width: 30%; height: 35px;">
+        </div>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        let autocomplete;
+        function initAutocomplete(){
+            autocomplete = new google.maps.places.Autocomplete(
+                document.getElementById('autocomplete'),
+                {
+                types: ['establishment'],
+                componentRestrictions:{'country':['AU']},
+                fields:['place_id', 'geometry','name']
+                });
+        }
+
+    </script>
+
+</body>
+</html>
